@@ -1,0 +1,67 @@
+.history-container {
+  background: black;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(255,255,255,0.1);
+  border: 2px solid white;
+}
+
+.history-container h2 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.history-instruction {
+  text-align: center;
+  color: #999;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-item {
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.history-date {
+  font-weight: bold;
+  color: #ff4444;
+  margin-bottom: 15px;
+}
+
+.history-preferences,
+.history-games {
+  margin-top: 15px;
+}
+
+.history-preferences ul,
+.history-games ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.history-preferences li,
+.history-games li {
+  margin: 5px 0;
+  color: #ccc;
+}
+
+.history-game-link {
+  color: #ff4444;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+
+.history-game-link:hover {
+  color: #ff6666;
+  text-decoration: none;
+}
+

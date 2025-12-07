@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: black;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: black;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(255,255,255,0.1);
+  border: 2px solid white;
+}
+
+.navbar button {
+  padding: 10px 20px;
+  border: 2px solid white;
+  background: black;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navbar button:hover {
+  background: #ff4444;
+  color: white;
+  border-color: #ff4444;
+}
+
+.navbar button.active {
+  background: white;
+  color: black;
+  border-color: #ff4444;
+}
+
+.home-screen {
+  text-align: center;
+  background: black;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(255,255,255,0.1);
+  border: 2px solid white;
+}
+
+.home-screen h1 {
+  margin-bottom: 30px;
+  color: white;
+}
+
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.primary-button {
+  padding: 15px 40px;
+  font-size: 18px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.primary-button:hover {
+  transform: scale(1.05);
+  background: #ff4444;
+  color: white;
+}
+

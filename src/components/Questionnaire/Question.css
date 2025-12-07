@@ -1,0 +1,124 @@
+.question-container {
+  text-align: center;
+  padding: 20px;
+}
+
+.question-container h2 {
+  margin-bottom: 40px;
+  color: white;
+  font-size: 24px;
+}
+
+.slider-container {
+  margin: 40px 0;
+}
+
+.slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 5px;
+  background: #333;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff4444;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff4444;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.slider-labels-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: white;
+  font-weight: 600;
+}
+
+.slider-value {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.option-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background: black;
+  border: 2px solid white;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s;
+}
+
+.option-button:hover {
+  background: #ff4444;
+  color: white;
+  border-color: #ff4444;
+  transform: scale(1.02);
+}
+
+.option-button.selected {
+  background: white;
+  color: black;
+  border-color: #ff4444;
+}
+
+.any-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: black;
+  border: 2px solid white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  transition: all 0.2s;
+}
+
+.any-button:hover {
+  background: #ff4444;
+  color: white;
+  border-color: #ff4444;
+}
+
+.constant-definition {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #ccc;
+  font-style: italic;
+}
+
